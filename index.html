@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Living Strength Ministries Podcast — Body, Mind &amp; Spirit</title>
+  <meta name="description" content="Official home of the Living Strength Ministries Podcast with John E. Peterson. Whole-person wellness—Body, Mind, and Spirit—anchored in Philippians 4:13." />
+  <link rel="alternate" type="application/rss+xml" title="Living Strength Ministries Podcast RSS" href="./feed.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="container nav">
+      <a href="#" class="brand">
+        <span class="brand-dot"></span>
+        <span>Living Strength Ministries</span>
+      </a>
+      <div class="nav-links">
+        <a href="#episodes">Episodes</a>
+        <a href="#clips">Shorts &amp; Clips</a>
+        <a href="#about">About</a>
+        <a href="#subscribe" class="btn btn-sm btn-primary">Subscribe</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="badge">Living with Strength, Integrity, and Purpose</div>
+          <h1>Living Strength Ministries Podcast</h1>
+          <p class="lead">
+            Hosted by founder John E. Peterson. Anchored in Philippians 4:13 and a Body, Mind, and Spirit mission—watch full video episodes on YouTube and Spotify, or listen anywhere.
+          </p>
+          <div class="platform-row" id="subscribe">
+            <a class="platform-btn yt" href="https://www.youtube.com/watch?v=B2ZhPdeDxHE" target="_blank" rel="noopener">▶ Watch Preview on YouTube</a>
+            <a class="platform-btn sp" href="https://open.spotify.com" target="_blank" rel="noopener">● Listen on Spotify</a>
+            <a class="platform-btn ap" href="https://podcasts.apple.com" target="_blank" rel="noopener">◎ Apple Podcasts</a>
+            <a class="platform-btn rss" href="./feed.xml">⌁ RSS Feed</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>Series 1: Life, Faith &amp; Fitness</strong><span>Luke 2:52 &amp; Philippians 4:13</span></div>
+            <div><strong>12–14 Min Episodes</strong><span>Simple, Weekly Bible-Based Strength</span></div>
+            <div><strong>Watch &amp; Listen</strong><span>YouTube • Spotify • Apple</span></div>
+          </div>
+        </div>
+
+        <div class="hero-art-card">
+          <img
+            src="./assets/cover-art.jpg"
+            alt="Living Strength Ministries Podcast Cover Art"
+            class="cover-art"
+            onerror="this.style.display='none'; document.getElementById('art-fallback').style.display='flex';"
+          />
+          <div id="art-fallback" class="cover-fallback" style="display:none;">
+            <span>PHILIPPIANS 4:13</span>
+            <h2>LIVING<br />STRENGTH</h2>
+            <p>MINISTRIES PODCAST • JOHN PETERSON</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Official Preview Video -->
+    <section id="preview" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Official Preview</span>
+            <h2>Living Strength Ministries Podcast Preview</h2>
+          </div>
+          <a href="https://www.youtube.com/watch?v=B2ZhPdeDxHE" target="_blank" rel="noopener" class="text-link">Open on YouTube →</a>
+        </div>
+
+        <div class="video-feature">
+          <div class="video-embed">
+            <iframe
+              src="https://www.youtube.com/embed/B2ZhPdeDxHE"
+              title="Living Strength Ministries Podcast Preview — John E. Peterson"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="video-meta">
+            <span class="badge">Series 1: Life, Faith &amp; Fitness</span>
+            <h3>Real strength isn't just physical, and it isn't just spiritual. It's all of it, working together.</h3>
+            <p>
+              Join host <strong>John E. Peterson</strong> for practical, 12–14 minute Bible-based episodes anchored in Luke 2:52 (KJV) and Philippians 4:13—built to encourage you in life, faith, and fitness whether you're 25 or 75.
+            </p>
+            <div class="platform-row" style="margin-top: 20px; margin-bottom: 0;">
+              <a class="btn btn-primary" href="https://www.youtube.com/watch?v=B2ZhPdeDxHE" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+              <a class="platform-btn" href="./assets/studio-backdrop-organic.jpg" target="_blank" rel="noopener">🖼 View Full Studio Backdrop</a>
+              <a class="platform-btn" href="https://www.youtube.com/watch?v=B2ZhPdeDxHE" target="_blank" rel="noopener">Open on John's Channel</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Episodes Section -->
+    <section id="episodes" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Series 1: Life, Faith &amp; Fitness</span>
+            <h2>Preview &amp; Episode Lineup</h2>
+          </div>
+          <a href="https://www.youtube.com/watch?v=B2ZhPdeDxHE" target="_blank" rel="noopener" class="text-link">Watch Official Preview →</a>
+        </div>
+
+        <div id="episode-list" class="episode-grid"></div>
+      </div>
+    </section>
+
+    <!-- Shorts / Clips Section -->
+    <section id="clips" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Highlights</span>
+            <h2>Featured Clips &amp; Shorts</h2>
+          </div>
+          <span class="muted">1–3 minute moments pulled from full episodes</span>
+        </div>
+
+        <div class="clips-grid">
+          <article class="clip-card">
+            <a href="https://www.youtube.com/watch?v=B2ZhPdeDxHE" target="_blank" rel="noopener" style="text-decoration:none; color:inherit;">
+              <div class="clip-thumb" style="background: linear-gradient(145deg, rgba(13,24,34,0.32), rgba(10,18,26,0.88)), url('https://i.ytimg.com/vi/B2ZhPdeDxHE/hqdefault.jpg') center/cover no-repeat;"><span>PREVIEW • LIVE</span></div>
+              <h3>Living Strength Ministries Podcast Preview</h3>
+              <p>John E. Peterson introduces Series 1: Life, Faith &amp; Fitness and the 5-episode journey ahead.</p>
+            </a>
+          </article>
+          <article class="clip-card">
+            <a href="#about" style="text-decoration:none; color:inherit;">
+              <div class="clip-thumb"><span>COMING SOON • EP 01</span></div>
+              <h3>Ep. 1 Highlight — Strength Starts Here</h3>
+              <p>Featured vertical Short from Episode 1 exploring how Life, Faith, and Fitness work together.</p>
+            </a>
+          </article>
+          <article class="clip-card">
+            <a href="#about" style="text-decoration:none; color:inherit;">
+              <div class="clip-thumb"><span>COMING SOON • EP 02</span></div>
+              <h3>Ep. 2 Highlight — Ordering Your Days</h3>
+              <p>Featured vertical Short from Episode 2 on guarding your first hour and intentional rest.</p>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Guest CTA -->
+    <section id="about" class="section">
+      <div class="container about-box">
+        <div>
+          <span class="eyebrow">Meet the Host</span>
+          <h2>Hosted by John E. Peterson</h2>
+          <p>
+            Founder of Living Strength Ministries — dedicated to Living with Strength, Integrity, and Purpose through a holistic Body, Mind, and Spirit approach grounded in Philippians 4:13.
+          </p>
+        </div>
+        <div class="newsletter-card">
+          <h3>Get Notified on Launch Day</h3>
+          <p>Drop your email to get Episode 1, bonus clips, and show notes straight to your inbox.</p>
+          <form id="notify-form" class="notify-form">
+            <input type="email" id="notify-email" placeholder="you@example.com" required />
+            <button type="submit" class="btn btn-primary">Join the List</button>
+          </form>
+          <p id="notify-status" class="form-status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Living Strength Ministries. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="./feed.xml">RSS Feed</a>
+        <a href="mailto:podcast@livingstrengthministries.com">Guest &amp; Sponsor Inquiries</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
