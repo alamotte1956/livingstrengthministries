@@ -203,6 +203,23 @@ if (menuToggle && mobileMenu) {
   });
 }
 
+// Clean Click-to-Play Studio Video Player (hides YouTube branding & chrome until clicked)
+const previewPlayer = document.getElementById("preview-player");
+const playPreviewBtn = document.getElementById("play-preview-btn");
+if (previewPlayer && playPreviewBtn) {
+  playPreviewBtn.addEventListener("click", () => {
+    const videoId = previewPlayer.dataset.videoId;
+    if (!videoId) return;
+    const iframe = document.createElement("iframe");
+    iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1&iv_load_policy=3&playsinline=1`;
+    iframe.title = "Living Strength Ministries Podcast Preview — John E. Peterson";
+    iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    iframe.allowFullscreen = true;
+    previewPlayer.innerHTML = "";
+    previewPlayer.appendChild(iframe);
+  });
+}
+
 // Launch Notification Form (local save + direct mailto confirmation for John's inbox)
 const form = document.getElementById("notify-form");
 const emailInput = document.getElementById("notify-email");
@@ -226,7 +243,7 @@ if (form && emailInput && statusEl) {
     const body = encodeURIComponent(
       `Hi John,\n\nPlease add my email (${email}) to the Living Strength Ministries Podcast launch notification list for Series 1.\n\nThank you!`
     );
-    const mailtoHref = `mailto:podcast@livingstrengthministries.com?subject=${subject}&body=${body}`;
+    const mailtoHref = `mailto:john.peterson@livingstrengthministries.com?subject=${subject}&body=${body}`;
 
     statusEl.innerHTML = `Thanks! <strong>${email}</strong> is ready — <a href="${mailtoHref}">click here to send your confirmation directly to John's inbox</a>.`;
     emailInput.value = "";
