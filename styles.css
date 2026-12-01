@@ -13,7 +13,7 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; overflow-x: hidden; }
 
 body {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -22,9 +22,10 @@ body {
     radial-gradient(circle at 88% 12%, rgba(223, 152, 62, 0.22) 0%, rgba(223, 152, 62, 0.06) 24%, rgba(12, 22, 32, 0) 56%),
     radial-gradient(circle at 12% 48%, rgba(28, 49, 68, 0.35) 0%, rgba(12, 22, 32, 0) 50%),
     linear-gradient(180deg, #0d1822 0%, #0b151f 45%, #09121a 100%);
-  background-attachment: fixed;
   color: var(--text);
   line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
 }
 
 .container {
@@ -442,6 +443,26 @@ h1 {
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
 }
 
+.video-player-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.mobile-yt-bar {
+  display: none;
+  text-align: center;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: rgba(223, 162, 84, 0.14);
+  border: 1px solid rgba(223, 162, 84, 0.35);
+  color: #f0be7a;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
 .video-embed {
   position: relative;
   width: 100%;
@@ -458,63 +479,6 @@ h1 {
   width: 100%;
   height: 100%;
   border: 0;
-}
-
-.video-facade {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  padding: 0;
-  border: 0;
-  background: #080f16;
-  cursor: pointer;
-  display: block;
-}
-
-.video-poster {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: transform 0.35s ease;
-}
-
-.video-facade:hover .video-poster {
-  transform: scale(1.03);
-}
-
-.video-scrim {
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(circle at 50% 45%, rgba(12, 22, 32, 0.25) 0%, rgba(8, 15, 22, 0.72) 100%);
-}
-
-.video-play-btn {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 14px 24px;
-  border-radius: 999px;
-  background: linear-gradient(135deg, #e5aa5b, #c78332);
-  color: #0b131b;
-  font-family: 'Space Grotesk', sans-serif;
-  font-weight: 700;
-  font-size: 0.96rem;
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55), 0 0 28px rgba(223, 162, 84, 0.38);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.video-facade:hover .video-play-btn {
-  transform: translate(-50%, -50%) scale(1.05);
-  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.65), 0 0 36px rgba(223, 162, 84, 0.52);
-}
-
-.play-triangle {
-  font-size: 0.9rem;
 }
 
 .video-meta h3 {
@@ -789,14 +753,37 @@ h1 {
 }
 
 @media (max-width: 860px) {
-  .hero-grid, .about-layout, .clips-grid, .video-feature { grid-template-columns: 1fr; }
-  .episode-top { flex-direction: column; align-items: flex-start; }
+  .hero { padding: 36px 0 44px; }
+  .section { padding: 48px 0; }
+  .section-head { flex-direction: column; align-items: flex-start; gap: 8px; margin-bottom: 22px; }
+  .section h2 { font-size: 1.6rem; }
+  .hero-grid, .about-layout, .clips-grid, .video-feature { grid-template-columns: 1fr; gap: 24px; }
+  .hero-art-card { max-width: 290px; width: 100%; margin: 0 auto; }
+  .video-feature { padding: 14px; border-radius: 16px; }
+  .mobile-yt-bar { display: block; }
+  .platform-row { gap: 8px; margin-bottom: 24px; }
+  .platform-btn, .btn { min-height: 46px; }
+  .platform-btn { flex: 1 1 calc(50% - 8px); justify-content: center; font-size: 0.88rem; padding: 10px 12px; }
+  .platform-btn.yt { flex: 1 1 100%; }
+  .hero-stats { gap: 16px; }
+  .episode-card { padding: 18px; }
+  .episode-top { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .episode-actions { width: 100%; }
+  .episode-actions .btn { width: 100%; }
+  .host-card, .newsletter-card { padding: 20px; }
+  .host-contact { flex-direction: column; gap: 10px; }
+  .host-contact a { overflow-wrap: anywhere; }
   .nav-links { display: none; }
   .menu-toggle { display: inline-flex; }
   .notify-form { flex-direction: column; }
+  .notify-form input { font-size: 16px; min-height: 48px; }
   .footer-inner { flex-direction: column; text-align: center; }
+  .footer-links { flex-wrap: wrap; justify-content: center; }
 }
 
 @media (max-width: 560px) {
   .roadmap-grid { grid-template-columns: 1fr; }
+  .host-header { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .brand { font-size: 0.96rem; }
+  .platform-btn { flex: 1 1 100%; }
 }
