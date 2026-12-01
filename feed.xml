@@ -9,9 +9,11 @@
     <atom:link href="https://livingstrengthministries.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-us</language>
     <copyright>© 2026 Living Strength Ministries</copyright>
+    <lastBuildDate>Tue, 01 Dec 2026 22:20:00 GMT</lastBuildDate>
+    <itunes:subtitle>Living with Strength, Integrity, and Purpose — Body, Mind &amp; Spirit</itunes:subtitle>
     <itunes:author>John E. Peterson</itunes:author>
-    <itunes:summary>Living with Strength, Integrity, and Purpose — welcome to the Living Strength Ministries Podcast with founder John E. Peterson. Built on a holistic Body, Mind, and Spirit philosophy anchored in Philippians 4:13, each episode blends practical physical fitness, scripture-based mental renewal, and faith-centered community.</itunes:summary>
-    <description>Living with Strength, Integrity, and Purpose — welcome to the Living Strength Ministries Podcast with founder John E. Peterson. Built on a holistic Body, Mind, and Spirit philosophy anchored in Philippians 4:13, each episode blends practical physical fitness, scripture-based mental renewal, and faith-centered community.</description>
+    <itunes:summary>Living with Strength, Integrity, and Purpose — welcome to the Living Strength Ministries Podcast with founder John E. Peterson. Built on a holistic Body, Mind, and Spirit philosophy anchored in Philippians 4:13 and Luke 2:52, each episode blends practical physical fitness, scripture-based mental renewal, and faith-centered community.</itunes:summary>
+    <description>Living with Strength, Integrity, and Purpose — welcome to the Living Strength Ministries Podcast with founder John E. Peterson. Built on a holistic Body, Mind, and Spirit philosophy anchored in Philippians 4:13 and Luke 2:52, each episode blends practical physical fitness, scripture-based mental renewal, and faith-centered community.</description>
     <itunes:type>episodic</itunes:type>
     <itunes:owner>
       <itunes:name>John E. Peterson</itunes:name>
@@ -22,19 +24,27 @@
       <itunes:category text="Christianity" />
     </itunes:category>
     <itunes:category text="Health &amp; Fitness" />
-    <itunes:image href="https://livingstrengthministries.com/assets/cover-art.jpg" />
+    <itunes:image href="https://livingstrengthministries.com/assets/podcast-cover-3000.jpg" />
+    <image>
+      <url>https://livingstrengthministries.com/assets/podcast-cover-3000.jpg</url>
+      <title>Living Strength Ministries Podcast</title>
+      <link>https://livingstrengthministries.com</link>
+    </image>
 
     <item>
       <title>Living Strength Ministries Podcast Preview</title>
       <itunes:title>Living Strength Ministries Podcast Preview</itunes:title>
+      <itunes:author>John E. Peterson</itunes:author>
       <itunes:episodeType>trailer</itunes:episodeType>
       <link>https://www.youtube.com/watch?v=B2ZhPdeDxHE</link>
       <description><![CDATA[Living Strength Ministries Podcast – Series 1: Life, Faith & Fitness. Real strength isn't just physical, and it isn't just spiritual. It's all of it, working together. Join host John E. Peterson for practical, 12–14 minute Bible-based episodes anchored in Luke 2:52 (KJV) and Philippians 4:13. Watch the official preview on YouTube: https://www.youtube.com/watch?v=B2ZhPdeDxHE]]></description>
+      <content:encoded><![CDATA[<p><strong>Living Strength Ministries Podcast – Series 1: Life, Faith &amp; Fitness</strong></p><p>Real strength isn't just physical, and it isn't just spiritual. It's all of it, working together. Join host John E. Peterson for practical, 12–14 minute Bible-based episodes anchored in Luke 2:52 (KJV) and Philippians 4:13.</p><p>Watch the official video preview on YouTube: <a href="https://www.youtube.com/watch?v=B2ZhPdeDxHE">https://www.youtube.com/watch?v=B2ZhPdeDxHE</a></p>]]></content:encoded>
       <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">living-strength-ministries-preview-B2ZhPdeDxHE</guid>
-      <itunes:duration>01:32</itunes:duration>
+      <itunes:duration>92</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://livingstrengthministries.com/audio/ep000-preview.mp3" length="2208000" type="audio/mpeg" />
+      <itunes:image href="https://livingstrengthministries.com/assets/podcast-cover-3000.jpg" />
+      <enclosure url="https://livingstrengthministries.com/audio/ep000-preview.m4a" length="1486267" type="audio/x-m4a" />
     </item>
   </channel>
 </rss>
